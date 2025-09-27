@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pet Adoption </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav-bar">
+      <h1><span aria-label="paw" class="paw">🐾</span> Pet Adoption </h1>
+      <button id="toggleDark" class="toggle-dark" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+  <main class="container">
+    <section class="filters card">
+      <label>
+        Species:
+        <select id="speciesFilter">
+          <option value="all">All</option>
+          <option value="dog">Dog</option>
+          <option value="cat">Cat</option>
+          <option value="other">Other</option>
+        </select>
+      </label>
+      <label>
+        Age:
+        <select id="ageFilter">
+          <option value="all">All</option>
+          <option value="baby">Baby</option>
+          <option value="young">Young</option>
+          <option value="adult">Adult</option>
+          <option value="senior">Senior</option>
+        </select>
+      </label>
+      <label>
+        Gender:
+        <select id="genderFilter">
+          <option value="all">All</option>
+          <option value="female">Female</option>
+          <option value="male">Male</option>
+        </select>
+      </label>
+      <button id="showFavorites" class="fav-btn" title="Show favorites">❤️ Favorites</button>
+    </section>
+    <section id="petsGrid" class="pets-grid"></section>
+    <div id="petModal" class="modal hidden" tabindex="-1" aria-modal="true"></div>
+    <div id="modalOverlay" class="modal-overlay hidden"></div>
+  </main>
+  <footer>
+    <div class="container">
+      <small>Made by Avinash • Pet data is mock • <span id="modeLabel">Dark Mode: Off</span></small>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
